@@ -87,3 +87,9 @@
 **Fix:** Changed the handler name to `Restart linkwatch` so it matches the notification used by the tasks.
 
 **Prevent:** Double check that handler names and notification names match exactly, including capitalization.
+
+## Optional
+
+**R1 — Nagios:** The HTTP service used `bytown-web`, but the defined host was `bytown-web-14`. Changed the service host name to `bytown-web-14` in `optional/bytown.cfg`.
+
+**R2 — Elasticsearch bulk file:** One event used the index name `bytown-event` instead of `bytown-events`. Corrected the index name in `optional/events.ndjson`.
