@@ -1,7 +1,6 @@
-
 # NET2008 Practical Assessment 4 — Pipeline Incident Audit
 
-## Fault 1 — Incorrect device field in linkwatch.py
+## Fault 1: Incorrect device field in linkwatch.py
 
 **Symptom:** The program was reading the wrong information for the device when processing the log file.
 
@@ -12,7 +11,7 @@
 **Prevent:** Check that the program is reading the correct fields from the log file and test it with a few different entries.
 
 
-## Fault 2 — Comment lines not skipped in linkwatch.py
+## Fault 2: Comment lines not skipped in linkwatch.py
 
 **Symptom:** The program was not properly ignoring comment lines in the log file.
 
@@ -23,7 +22,7 @@
 **Prevent:** Test the program with log files containing comments, blank lines, and regular entries to make sure they are handled correctly.
 
 
-## Fault 3 — Incorrect Python matrix variable in .github/workflows/ci.yml
+## Fault 3: Incorrect Python matrix variable in .github/workflows/ci.yml
 
 **Symptom:** The GitHub Actions workflow was using a Python variable that did not match the one defined in the matrix.
 
@@ -34,7 +33,7 @@
 **Prevent:** Double check variable names in the workflow to make sure they match wherever they are being used.
 
 
-## Fault 4 — Jenkins pipeline built the image before testing
+## Fault 4: Jenkins pipeline built the image before testing
 
 **Symptom:** The Jenkins pipeline was building the Docker image before running the tests.
 
@@ -45,7 +44,7 @@
 **Prevent:** Make sure tests are completed before moving on to building or packaging an application.
 
 
-## Fault 5 — Incorrect exposed port in Dockerfile
+## Fault 5: Incorrect exposed port in Dockerfile
 
 **Symptom:** The Dockerfile was exposing a different port from the one the application actually uses.
 
@@ -56,7 +55,7 @@
 **Prevent:** Check the application's listening port before setting up the Docker configuration.
 
 
-## Fault 6 — Incorrect port mapping in compose.yaml
+## Fault 6: Incorrect port mapping in compose.yaml
 
 **Symptom:** The port mapping in the Compose file was not written in the correct format.
 
@@ -67,7 +66,7 @@
 **Prevent:** Check the YAML formatting and make sure the settings use the correct structure.
 
 
-## Fault 7 — Incorrect application directory variable in ansible/site.yml
+## Fault 7: Incorrect application directory variable in ansible/site.yml
 
 **Symptom:** The Ansible playbook was using a directory variable that was not defined in the configuration.
 
@@ -78,7 +77,7 @@
 **Prevent:** Check that the variable names used in the playbook match the names defined in the Ansible configuration files.
 
 
-## Fault 8 — Ansible handler name mismatch in ansible/site.yml
+## Fault 8: Ansible handler name mismatch in ansible/site.yml
 
 **Symptom:** The Ansible tasks were notifying a handler, but the handler name did not match.
 
